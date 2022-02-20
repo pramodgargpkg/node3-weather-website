@@ -9,7 +9,6 @@ const geocode = (address, callback) => {
             console.log(body.features)
             callback('unable to find city. Try another search', undefined)
         } else {
-            console.log(body.features[0])
             callback(undefined, {
                 latitude: body.features[0].center[1],
                 longitude: body.features[0].center[0],
